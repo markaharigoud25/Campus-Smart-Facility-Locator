@@ -28,8 +28,10 @@ On a freshly initialized database, initial counts should be 9 locations, 10 faci
 - CO1: entity-relationship modelling.
 - CO2: relational constraints and normalization.
 - CO3: SQL querying (relational SQL portion).
-- PO1, PO2, PO3, PO5, PO8, PO9, PO11
-- PSO1, PSO2
-- SDG 4, 9, 11
+- PO1, PO2, PO3, PO4, PO5, PO6, PO11
+- PSO1, PSO3
+- SDG 9, SDG 11
+
+PO and PSO mappings follow the DBMS lab syllabus mapping for CO1–CO3; they do not imply that every associated outcome is independently demonstrated by the project.
 
 Sample data is illustrative, not a live campus directory.
